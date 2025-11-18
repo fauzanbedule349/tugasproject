@@ -1,0 +1,277 @@
+/* === RESET & FONT === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #F7F5F2;
+  color: #333;
+  transition: background 0.5s, color 0.5s;
+}
+
+/* === NAVBAR === */
+header {
+  background-color: #DCD6CC;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 50px;
+  z-index: 1000;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.logo{
+  max-width: 200px;
+
+}
+.logo img {
+width: 100%;
+display: flex;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #000000;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: x#ff7700;
+}
+
+#mode-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #6F6860;
+  transition: transform 0.3s;
+}
+#mode-toggle:hover {
+  transform: scale(1.2);
+}
+
+/* === SECTIONS === */
+section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 100px 20px 60px;
+}
+
+/* HERO */
+#hero {
+  background: url(assets/hero.jpeg) no-repeat center/cover;
+  color: white;
+  position: relative;
+}
+#hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.4);
+}
+#hero .content {
+  position: relative;
+  z-index: 1;
+}
+#hero h1 {
+  font-size: 3em;
+  margin-bottom: 15px;
+}
+#hero p {
+  font-size: 1.2em;
+}
+#hero .content {
+  position: relative;
+  z-index: 1;
+  padding: 20px 40px;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(3px);
+  border-radius: 12px;
+  animation: fadeUp 1.2s ease-out;
+}
+
+.hero-title {
+  font-size: 3.5em;
+  font-weight: 700;
+  line-height: 1.2;
+  text-shadow: 3px 3px 10px rgba(0,0,0,0.7);
+}
+
+.hero-title span {
+  color: #ffae42;
+}
+
+.hero-sub {
+  margin-top: 10px;
+  font-size: 1.3em;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+/* ABSENSI */
+
+/* .absensi{
+  background-color: #cbc6be;
+} */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 380px;
+  background: #DCD6CC;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+input, select {
+  padding: 10px;
+  border: 1px solid #A99F96;
+  border-radius: 5px;
+}
+button {
+  background: #6F6860;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+button:hover {
+  background: #A99F96;
+}
+.absensi-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+/* .absensi-img {
+  width: 330px;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.3);
+} */
+/* === ABSENSI GRID === */
+
+.absensi-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  width: 80%;
+  margin: auto;
+}
+
+.absensi-left {
+  display: flex;
+  justify-content: center;
+}
+
+.absensi-img {
+  width: 90%;
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.absensi-right h2 {
+  margin-bottom: 20px;
+  font-size: 2em;
+  text-align: left;
+}
+
+.absensi-right form {
+  margin-top: 10px;
+}
+
+
+
+/* RAK BUKU */
+.rak{
+    background-color: #cbc6be;
+}
+.book-rack {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  width: 80%;
+  margin-top: 20px;
+}
+.card {
+  background: #DCD6CC;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+/* === PEMINJAMAN GRID === */
+.peminjaman{
+    background-color: #cbc6be;
+}
+
+.pinjam-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  width: 60%;
+  margin: auto;
+  align-items: center;
+  padding-top: 40px;
+}
+
+.pinjam-left h2 {
+  margin-bottom: 25px;
+  font-size: 2em;
+  text-align: left;
+}
+
+.pinjam-img {
+  width: 90%;
+  max-width: 420px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.label-waktu {
+  margin-top: 5px;
+  font-weight: 600;
+  text-align: left;
+  display: block;
+  color: #333;
+}
+
+
+/* FOOTER */
+footer {
+  background-color: #6F6860;
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
