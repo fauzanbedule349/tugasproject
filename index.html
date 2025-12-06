@@ -7,6 +7,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
   <script src="https://unpkg.com/lucide@latest"></script>
   <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+   <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet"/>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -22,6 +23,7 @@
       <li><a href="#rak">Rak Buku</a></li>
       <li><a href="#ebook">E-Book</a></li>
       <li><a href="#peminjaman">Peminjaman</a></li>
+      <li><a href="#footer">Anggota</a></li>
     </ul>
   </nav>
 </header>
@@ -43,7 +45,7 @@
 
     
     <div class="absensi-left">
-      <img src="assets/Absensi.jpg" alt="Absensi" class="absensi-img">
+      <img src="assets/absensi-hd.jpg" alt="Absensi" class="absensi-img">
     </div>
 
     
@@ -67,19 +69,44 @@
     <h2 data-aos="fade-up"><i data-lucide="book"></i> Rak Buku</h2>
     <div class="book-rack">
       <div class="card" data-aos="flip-left">
-        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=80" alt="">
-        <h3>Rak 1: Teknologi</h3>
-        <p>Buku: Algoritma, Struktur Data, Jaringan Komputer</p>
+        <img src="assets/Rak-Buku/bisnis.jpg" alt="">
+        <h3>Rak 1: Teknologi & Komputer</h3>
+        <p>uku: Algoritma, Struktur Data, Jaringan Komputer</p>
       </div>
       <div class="card" data-aos="flip-left">
-        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=400&q=80" alt="">
-        <h3>Rak 2: Sains</h3>
-        <p>Buku: Fisika Modern, Biologi Dasar, Kimia Terapan</p>
+        <img src="assets/Rak-Buku/filsafat.jpg" alt="">
+        <h3>Rak 2: Filsafat & Logika</h3>
+        <p>Buku: Filsafat Timur, Etika Dasar, Logika Formal</p>
       </div>
       <div class="card" data-aos="flip-left">
-        <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=400&q=80" alt="">
-        <h3>Rak 3: Sastra</h3>
-        <p>Buku: Novel Klasik, Puisi, Cerpen Nusantara</p>
+        <img src="assets/Rak-Buku/kesehatan.jpg" alt="">
+        <h3>Rak 3: Kesehatan & Kedokteran </h3>
+        <p>Buku: Anatomi Manusia, Gizi Seimbang, Kesehatan Mental </p>
+      </div>
+      <div class="card" data-aos="flip-left">
+        <img src="assets/Rak-Buku/matematika.jpg" alt="">
+        <h3>Rak 4: Matematika & Statistika </h3>
+        <p>Buku: Aljabar Linear, Kalkulus Lanjut, Statistika Inferensi</p>
+      </div>
+      <div class="card" data-aos="flip-left">
+        <img src="assets/Rak-Buku/pengembangan diri.jpg" alt="">
+        <h3>Rak 5: Pengembangan Diri</h3>
+        <p>Buku: Manajemen Waktu, Cara Berinvestasi, Panduan Memasak</p>
+      </div>
+      <div class="card" data-aos="flip-left">
+        <img src="assets/Rak-Buku/sains.jpg" alt="">
+        <h3>Rak 6: Sains</h3>
+        <p>Buku: Fisika Kuantum, Biologi Molekuler, Kimia Organik</p>
+      </div>
+      <div class="card" data-aos="flip-left">
+        <img src="assets/Rak-Buku/sejarah.jpg" alt="">
+        <h3>Rak 7: Sejarah & Arkeologi</h3>
+        <p>Buku: Sejarah Dunia Kuno, Arkeologi Nusantara, Fakta Perang Dingin</p>
+      </div>
+      <div class="card" data-aos="flip-left">
+        <img src="assets/Rak-Buku/seni desain.jpg" alt="">
+        <h3>Rak 8: Seni & Desain</h3>
+        <p>Buku: Teori Warna, Sejarah Seni Rupa, Arsitektur Modern</p>
       </div>
     </div>
   </section>
@@ -87,22 +114,49 @@
   <!-- SECTION E-BOOK -->
   <section id="ebook">
     <h2 data-aos="fade-down"><i data-lucide="monitor"></i> Koleksi E-Book</h2>
-    <div class="book-rack">
-      <div class="card" data-aos="zoom-in">
-        <h3>AI untuk Pemula</h3>
-        <p>Dasar-dasar kecerdasan buatan secara sederhana.</p>
-        <button>Unduh E-Book</button>
+    
+  <div class="ebook-wrapper">
+    <button class="arrow left" onclick="scrollCards(-250)">&#10094;</button>
+    <div class="ebook-rack">
+      <div class="card-ebook" data-aos="zoom-in">
+        <img src="assets/e-book/ebook-juki.jpg" alt="">
+        <h3>Si Juki Komik Strip</h3>
+        <p>Si Juki adalah komik humor yang<br>menggambarkan kehidupan <br>sehari-hari anak muda.</p>
+        <button><a href="https://www.perpus.org/komik/si-juki-komik-strip-by-faza-meonk" >Baca E-BOOK</a> </button>
       </div>
-      <div class="card" data-aos="zoom-in">
-        <h3>Fisika Kuantum Dasar</h3>
-        <p>Panduan memahami konsep dasar fisika kuantum.</p>
-        <button>Unduh E-Book</button>
+      <div class="card-ebook" data-aos="zoom-in">
+      <img src="assets/e-book/ebook-conan.jpg" alt="">
+        <h3>Konan</h3>
+        <p>Detektif Conan adalah cerita <br> tentang detektif yang terjebak <br>dalam tubuh anak kecil.</p>
+        <button><a href="https://www.perpus.org/komik/conan-case-part-2#google_vignette" >Baca E-BOOK</a> </button>
       </div>
-      <div class="card" data-aos="zoom-in">
-        <h3>Sejarah Nusantara</h3>
-        <p>Perjalanan sejarah bangsa Indonesia secara menyeluruh.</p>
-        <button>Unduh E-Book</button>
+      <div class="card-ebook" data-aos="zoom-in">
+        <img src="assets/e-book/ebook-aot.jpg" alt="">
+        <h3>Attack On Titan Vol 1</h3>
+        <p>Manusia bertarung melawan <br>raksasa pemakan manusia demi<br> bertahan hidup dan kebebasan</p>
+        <button><a href="https://www.perpus.org/komik/attack-on-titan-vol.01#google_vignette" >Baca E-BOOK</a> </button>
       </div>
+      <div class="card-ebook" data-aos="zoom-in">
+        <img src="assets/e-book/ebook-htmlandcss.png" alt="">
+        <h3>Pemrograman Web</h3>
+        <p>Dasar-dasar HTML <br>dan CSS secara sederhana.</p>
+        <button><a href="https://repository.penerbiteureka.com/media/publications/558672-pemrograman-web-html-dan-css-6269df31.pdf" >Baca E-BOOK</a> </button>
+      </div>
+      <div class="card-ebook" data-aos="zoom-in">
+        <img src="assets/e-book/ebook-java.png" alt="">
+        <h3>Java language</h3>
+        <p>Dasar-dasar bahasa java <br> secara sederhana.</p>
+        <button><a href="https://riptutorial.com/Download/java-language.pdf" >Baca E-BOOK</a> </button>
+      </div>
+      <div class="card-ebook" data-aos="zoom-in">
+        <img src="assets/e-book/ebook-kalkulus" alt="">
+        <h3>Kalkulus</h3>
+        <p>Dasar-dasar Kalkulus <br> secara sederhana.</p>
+        <button><a href="https://share.google/OgmvOBZZkTlAOufUv" >Baca E-BOOK</a> </button>
+      </div>
+      </div>
+         <button class="arrow right" onclick="scrollCards(250)">&#10095;</button>
+  </div>
     </div>
   </section>
 
@@ -111,9 +165,10 @@
   <div class="pinjam-grid" data-aos="fade-up">
 
     <div class="pinjam-left">
-      <h2><i data-lucide="clipboard-list"></i> Form Peminjaman Buku</h2>
+      <!-- <h2><i data-lucide="clipboard-list"></i> Form Peminjaman Buku</h2> -->
 
       <form id="pinjamForm">
+        <h2><i data-lucide="clipboard-list"></i> Form Peminjaman Buku</h2>
         <input type="text" placeholder="Nama Lengkap" required>
         <input type="text" placeholder="NIM" required>
         <input type="text" placeholder="Program Studi" required>
@@ -121,25 +176,103 @@
 
         <label class="label-waktu">Waktu Peminjaman</label>
         <input type="date" required>
-
+        
         <label class="label-waktu">Waktu Pengembalian</label>
         <input type="date" required>
 
         <button type="submit">Ajukan Peminjaman</button>
       </form>
     </div>
-    <div class="pinjam-right">
+    <!-- <div class="pinjam-right">
       <img src="assets/Peminjaman.jpg" alt="Peminjaman Buku" class="pinjam-img">
-    </div>
+    </div> -->
 
   </div>
 </section>
 
 
   <!-- FOOTER -->
-  <footer>
-    <p><i data-lucide="book-open"></i> 2025 PerpustakaanKU | Semua Hak Dilindungi</p>
-  </footer>
+ <footer class="footer" id="footer">
+   <div class="footer-col fakultas-box">
+       <h3>FICT <i class="ri-computer-line"></i></h3>
+       <!-- <p>Fakultas Ilmu Komputer Dan Teknologi</p> -->
+     </div>
+  <div class="footer-container">
+    <div class="footer-container-anggota">
+      
+      <div class="footer-col">
+      <h3>Muhammad Fauzan</h3>
+      <ul>
+        <li>4112755201250059</li>
+        <li>INFORMATIKA<br><span>_</span><br><span>_</span></li>
+         <li><a href="https://www.instagram.com/fauzanbedulll?igsh=MWo0ZHd2eGIwcjdxaQ==" target="_blank"><i class="ri-instagram-line"></i></a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3>Andika Hendro Widodo</h3>
+      <ul>
+        <li>4112755201250026</li>
+        <li>INFORMATIKA<br><span>_</span><br><span>_</span></li>
+         <li><a href="https://www.instagram.com/andikahendrowidodo17?igsh=MXV5eTRjenJidmI3ZQ==" target="_blank"><i class="ri-instagram-line"></i></a></li>
+          </ul>
+    </div>
+     <div class="footer-col">
+      <h3>Muhammad Refa Akbar</h3>
+      <ul>
+        <li>4112755201250072</li>
+        <li>INFORMATIKA<br><span>_</span><br><span>_</span></li>
+         <li><a href="https://www.instagram.com/akbaar_211?igsh=aGVtZDBiMmhvOHFr" target="_blank"><i class="ri-instagram-line"></i></a></li>
+          </ul>
+    </div>
+     <div class="footer-col">
+      <h3>Gunawan<br><span>_</span></h3>
+      <ul>
+        <li>4112755201250061</li>
+        <li>INFORMATIKA<br><span>_</span><br><span>_</span></li>
+         <li><a href="https://www.instagram.com/gnawnnnnnn?igsh=MTQwdDhxMGZiN2tsMQ==" target="_blank"><i class="ri-instagram-line"></i></a></li>
+          </ul>
+    </div>
+       <div class="footer-col">
+      <h3>Yosua Ezra <br><span>_</span></h3>
+      <ul>
+        <li>4112757201250065</li>
+        <li>SISTEM INFORMASI<br><span>_</span></li>
+         <li><a href="https://www.instagram.com/ezr.a17?igsh=ZzBsaWtieW1qcXRj&utm_source=qr" target="_blank"><i class="ri-instagram-line"></i></a></li>
+          </ul>
+    </div>
+    
+       <div class="footer-col">
+      <h3>Reyvan Alghifari Nurfadilla </h3>
+      <ul>
+        <li>4112755201250069</li>
+        <li>INFORMATIKA<br><span>_</span><br><span>_</span></li>
+         <li><a href="https://www.instagram.com/reyvan_alghifari?igsh=YWdmeHczdmhsNzdm" target="_blank"><i class="ri-instagram-line"></i></a></li>
+          </ul>
+    </div>
+     <div class="footer-col">
+      <h3>Nawang Wulan Fazryandari</h3>
+      <ul>
+        <li>4112757201250059</li>
+        <li>SISTEM INFORMASI <br><span>_</span></li>
+         <li><a href="https://www.instagram.com/fauzanbedulll?igsh=MWo0ZHd2eGIwcjdxaQ==" target="_blank"><i class="ri-instagram-line"></i></a></li>
+          </ul>
+    </div>
+     <div class="footer-col">
+      <h3>Nanda Agustin <br><span>_</span></h3>
+      <ul>
+        <li>4112755201250059</li>
+        <li>INFORMATIKA<br><span>_</span><br><span>_</span></li>
+         <li><a href="https://www.instagram.com/fauzanbedulll?igsh=MWo0ZHd2eGIwcjdxaQ==" target="_blank"><i class="ri-instagram-line"></i></a></li>
+          </ul>
+    </div>
+    
+  </div>
+</div>
+<div class="footer-bottom">
+  <p>© 2025 PerpustakaanKU — Kelompok 7 Basic Programming. All Rights Reserved.</p>
+</div>
+</footer>
+
 
   <!-- JS Eksternal -->
   <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
